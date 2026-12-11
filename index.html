@@ -325,7 +325,7 @@
     /* Architecture & Hardware Footprint Strip */
     .specs-strip {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 16px;
       max-width: 1080px;
       margin: 28px auto 0;
@@ -631,7 +631,7 @@
       <div class="video-card">
         <div class="video-wrapper">
           <video controls playsinline preload="metadata" poster="./demo-poster.jpg">
-            <source src="./demo.mp4" type="video/mp4">
+            <source src="Clips/hearthmind-leo-v1.2.0-offline-demo.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
         </div>
@@ -640,7 +640,7 @@
             <circle cx="12" cy="12" r="10"></circle>
             <polyline points="12 6 12 12 16 14"></polyline>
           </svg>
-          <strong>Live Verification:</strong> Unedited offline test on Ubuntu with Wi-Fi completely turned off.
+          <strong>Live Verification:</strong> Offline test on Ubuntu with Wi-Fi completely turned off (trimmed for length).
         </p>
       </div>
     </div>
@@ -674,7 +674,7 @@
             </svg>
           </div>
           <h3>Neural Voice ID Security</h3>
-          <p>Designed to recognize authorized speakers locally for role-based smart-home access control.</p>
+          <p>Recognizes authorized speakers locally with anti-spoofing replay-attack protection across three roles: Admin, Family, and Guest.</p>
         </div>
 
         <!-- Capability 3 -->
@@ -685,7 +685,7 @@
             </svg>
           </div>
           <h3>Smart Answering & Clarification</h3>
-          <p>Handles multi-device ambiguity (e.g., multiple kitchen lights) and natural follow-ups without repeating wake words.</p>
+          <p>Controls lights, fans, curtains, AC, and water heaters through Home Assistant, handling multi-device ambiguity and natural follow-ups without repeating wake words. For security, locks, gates, and garage doors are never controlled by voice.</p>
         </div>
 
         <!-- Capability 4 -->
@@ -696,7 +696,7 @@
             </svg>
           </div>
           <h3>Local RAG Vector Memory</h3>
-          <p>Built for local household context and preference persistence without external cloud databases.</p>
+          <p>Built for local household context and preference persistence without external cloud databases. Guest conversations are never stored.</p>
         </div>
 
         <!-- Capability 5 -->
@@ -717,8 +717,8 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
             </svg>
           </div>
-          <h3>White-Label & Hardware-Bound Licensing</h3>
-          <p>Built for smart-home integrators with local hardware-ID licensing and custom branding support.</p>
+          <h3>Hardware-Bound Integrator Licensing</h3>
+          <p>Built for smart home integrators with local hardware-ID licensing and zero recurring cloud fees.</p>
         </div>
       </div>
 
@@ -747,6 +747,20 @@
         </div>
         <div class="spec-box">
           <div class="spec-label">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            Language
+          </div>
+          <div class="spec-value">English only</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+            Compatibility
+          </div>
+          <div class="spec-value">Works through Home Assistant only (no native Control4, Crestron, or Savant integration)</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
             Deployment
           </div>
@@ -762,7 +776,7 @@
       <div class="cta-box" id="pilot-request">
         <h2>Request Private Pilot Access</h2>
         <p class="cta-copy">
-          Home Assistant integrators are invited to test the Linux beta on their own hardware. Experience low-latency, cloud-free local voice control with neural security.
+          Private Beta Pilot: Free for integrators to test on your own hardware in exchange for feedback. After the pilot, each client home installation is a $500 one-time license (no cloud or monthly fees).
         </p>
 
         <form class="pilot-form" id="pilot-form">
