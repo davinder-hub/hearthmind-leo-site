@@ -17,11 +17,14 @@
   <meta property="og:description" content="Multi-room offline voice OS for Home Assistant integrators. Zero cloud fees, zero APK/MDM headaches, up to 16 rooms via browser /satellite.">
   <meta property="og:url" content="https://davinder-hub.github.io/hearthmind-leo-site/">
   <meta property="og:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Hearthmind Leo v1.3.0 offline multi-room voice OS running with Airplane Mode ON">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hearthmind Leo v1.3.0 — Offline Voice OS for Home Assistant">
-  <meta name="twitter:description" content="Multi-room offline voice OS for Home Assistant. Zero cloud fees. Zero APK/MDM headaches. Built for integrators.">
+  <meta name="twitter:description" content="Software-only offline multi-room voice OS for Home Assistant. Zero cloud fees, runs on your own 4 GB VRAM Ubuntu PC.">
   <meta name="twitter:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
 
   <!-- Typography: Plus Jakarta Sans & JetBrains Mono -->
@@ -46,9 +49,9 @@
           "@type": "AggregateOffer",
           "priceCurrency": "USD",
           "lowPrice": "2500",
-          "highPrice": "2986",
+          "highPrice": "3000",
           "offerCount": "1",
-          "description": "Client all-in pricing ($2,500–$2,986) with $0/month recurring cloud fees. Founding Partner 30-Day Showroom NFR available for $0."
+          "description": "Typical turnkey client quote (~$2,500–$3,000 including your Ubuntu PC, Leo software license, and integrator install) with $0/month recurring cloud fees. Founding Partner 30-Day Showroom NFR available for $0."
         },
         "featureList": [
           "100% offline multi-room voice control for Home Assistant",
@@ -64,6 +67,16 @@
           "email": "hearthmindai@gmail.com",
           "url": "https://davinder-hub.github.io/hearthmind-leo-site/"
         }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Hearthmind Leo v1.3.0 — 100% Offline Home Assistant Voice OS Demo",
+        "description": "62-second offline demo recorded on Ubuntu 24.04 LTS with Airplane Mode enabled: Control Center overview, instant local light control, live Home Assistant weather, negation guard, and fail-closed lock policy.",
+        "thumbnailUrl": "https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg",
+        "uploadDate": "2026-12-22",
+        "duration": "PT1M2S",
+        "embedUrl": "https://www.youtube.com/embed/7UeVyXi_u3I",
+        "contentUrl": "https://www.youtube.com/watch?v=7UeVyXi_u3I"
       },
       {
         "@type": "FAQPage",
@@ -371,6 +384,36 @@
       justify-content: center;
       gap: 12px;
       flex-wrap: wrap;
+    }
+
+    .hero-note {
+      margin-top: 22px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      letter-spacing: 0.01em;
+      line-height: 1.55;
+    }
+
+    .cinema-bar-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .yt-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border-strong);
+      padding-bottom: 1px;
+      transition: color 0.16s var(--ease-out), border-color 0.16s var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .yt-link:hover {
+      color: #FFFFFF;
+      border-color: #FFFFFF;
     }
 
     .btn {
@@ -867,10 +910,10 @@
 
     .spec-cell {
       background: var(--surface-1);
-      padding: 30px 28px;
+      padding: 32px 28px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       transition: background 0.2s var(--ease-out);
     }
 
@@ -884,19 +927,21 @@
       text-transform: uppercase;
       letter-spacing: 0.1em;
       color: var(--text-dim);
+      line-height: 1.3;
     }
 
     .spec-v {
-      font-size: 1.06rem;
+      font-size: 1.08rem;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: var(--text-primary);
-      line-height: 1.35;
+      line-height: 1.45;
     }
 
     .spec-hint {
-      font-size: 0.80rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
+      line-height: 1.5;
     }
 
     /* Scope & Future Strip */
@@ -1227,6 +1272,22 @@
       .hero h1 {
         font-size: clamp(2.35rem, 11vw, 3.2rem);
       }
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+      .hero-actions .btn {
+        width: 100%;
+        border-radius: 14px;
+        padding: 14px 18px;
+        font-size: 0.88rem;
+        line-height: 1.35;
+        text-align: center;
+      }
+      .hero-note {
+        font-size: 0.71rem;
+      }
       .cinema-section {
         padding: 12px 0 76px;
       }
@@ -1325,6 +1386,9 @@
             <a href="#request-form" class="btn btn-primary">Book 10-Min Unplugged Demo &amp; 30-Day Showroom NFR ($0)</a>
             <a href="#demo" class="btn btn-glass">Watch 61s Proof &darr;</a>
           </div>
+          <p class="hero-note">
+            Software-only &middot; Bring your own 4 GB VRAM Ubuntu PC &middot; Plug-and-play setup in minutes (no Docker/YAML glue) &middot; 30-day test / Showroom NFR ($0)
+          </p>
         </div>
       </div>
     </section>
@@ -1340,7 +1404,10 @@
                   <span class="status-dot"></span>
                   Offline Verification Reel &mdash; v1.3.0
                 </span>
-                <span>AIRPLANE MODE ON &middot; 1080p &middot; 1:01</span>
+                <span class="cinema-bar-right">
+                  <span>AIRPLANE MODE ON &middot; 1080p &middot; 1:01</span>
+                  <a href="https://www.youtube.com/watch?v=7UeVyXi_u3I" target="_blank" rel="noopener noreferrer" class="yt-link">Watch on YouTube &nearr;</a>
+                </span>
               </div>
               <div class="video-aspect">
                 <video id="demo-video" controls playsinline preload="metadata" poster="./demo-poster-v1.3.0.jpg">
@@ -1428,7 +1495,7 @@
                 <!-- Center appliance hub -->
                 <rect x="218" y="72" width="124" height="76" rx="12" fill="#111114" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
                 <circle cx="236" cy="92" r="3" fill="#FFFFFF"/>
-                <text x="246" y="96" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="500">LEO APPLIANCE</text>
+                <text x="246" y="96" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="500">LEO VOICE OS</text>
                 <text x="234" y="118" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="9">LOCAL TLS · /satellite</text>
                 <text x="234" y="133" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="8.5">16 ROOMS · ZERO APK</text>
                 <!-- Left Top Node -->
@@ -1556,10 +1623,10 @@
             <div>
               <div class="cmp-label">
                 <span>Hearthmind Leo v1.3.0</span>
-                <span class="cmp-tag">CLIENT ALL-IN</span>
+                <span class="cmp-tag">TURNKEY CLIENT RANGE</span>
               </div>
-              <div class="cmp-price">$2,500&ndash;$2,986</div>
-              <div class="cmp-price-sub">$0/month forever &middot; 100% offline perpetual license</div>
+              <div class="cmp-price">~$2,500&ndash;$3,000</div>
+              <div class="cmp-price-sub">Typical turnkey client quote (your Ubuntu PC + Leo software license + integrator install) &middot; $0/mo forever</div>
             </div>
             <ul class="cmp-list">
               <li><span class="cmp-k">Cloud Dependency</span><span class="cmp-v">100% Offline, local LAN</span></li>
@@ -1573,8 +1640,8 @@
 
         <div class="margin-banner specular reveal">
           <div>
-            <div class="margin-stat">52.8%&ndash;60.5% Founding Partner Integrator Margin</div>
-            <div class="margin-sub">First 10 paid homes &middot; 30-Day Showroom NFR ($0). Founding Partner wholesale schedule is shared privately during the 10-minute live demo.</div>
+            <div class="margin-stat">52.8%&ndash;60.5% Founding Partner Margin</div>
+            <div class="margin-sub">Applies to the integrator&rsquo;s turnkey deployment (first 10 paid homes) &middot; 30-Day Showroom NFR ($0). Wholesale software pricing is shared privately during the 10-min live demo.</div>
           </div>
           <a href="#request-form" class="btn btn-primary">Book 10-Min Demo &rarr;</a>
         </div>
@@ -1586,9 +1653,9 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="section-kicker">Standard Hardware Specification</span>
-          <h2 class="section-title">One fixed appliance specification.</h2>
+          <h2 class="section-title">One fixed hardware specification.</h2>
           <p class="section-desc">
-            Consistent sizing across deployments so every installation behaves predictably offline.
+            <strong>Software-only offline license</strong> &mdash; bring your own Ubuntu 24.04 PC with a 4 GB VRAM dedicated GPU. Plug-and-play install in minutes, with no Docker or YAML glue.
           </p>
         </div>
 
@@ -1611,7 +1678,7 @@
           <div class="spec-cell">
             <span class="spec-k">Operating System</span>
             <span class="spec-v">Ubuntu 24.04 LTS (64-bit)</span>
-            <span class="spec-hint">Single offline appliance host</span>
+            <span class="spec-hint">Bring your own Ubuntu PC</span>
           </div>
           <div class="spec-cell">
             <span class="spec-k">Storage</span>
@@ -1697,10 +1764,10 @@
       <div class="container">
         <div class="cta-split reveal">
           <div class="cta-intro">
-            <span class="section-kicker">Founding Partner Program</span>
+            <span class="section-kicker">Integrators &amp; Reviewers</span>
             <h2>Book Your 10-Min Unplugged Demo</h2>
             <p>
-              Qualified Home Assistant integrators across the US, UK, Canada, EU, and AU/NZ can request a 30-Day Showroom NFR license ($0). Founding Partner wholesale pricing is shared privately during the live demo.
+              Home Assistant integrators across the US, UK, Canada, EU, and AU/NZ &mdash; plus creators reviewing offline Home Assistant voice &mdash; can request a 30-Day Showroom NFR / test license ($0). Wholesale software pricing is shared privately during the live demo.
             </p>
             <div class="cta-direct">
               Direct email:<br>
@@ -1708,15 +1775,16 @@
             </div>
           </div>
 
-          <form class="form-card specular" id="pilot-form">
+          <form class="form-card specular" id="pilot-form" action="https://formspree.io/f/mbgobbba" method="POST">
+            <input type="hidden" name="_subject" value="Hearthmind Leo v1.3.0 - 10-Min Demo & 30-Day Showroom NFR">
             <div class="form-grid">
               <div class="form-group">
                 <label for="name">Your Name *</label>
                 <input type="text" id="name" name="name" class="form-input" required autocomplete="name" placeholder="Alex Turner">
               </div>
               <div class="form-group">
-                <label for="company">Company / Integrator *</label>
-                <input type="text" id="company" name="company" class="form-input" required autocomplete="organization" placeholder="Apex Smart Systems">
+                <label for="company">Company / Channel</label>
+                <input type="text" id="company" name="company" class="form-input" autocomplete="organization" placeholder="Apex Smart Systems or YouTube channel">
               </div>
               <div class="form-group">
                 <label for="email">Work Email *</label>
@@ -1727,12 +1795,13 @@
                 <input type="text" id="market" name="market" class="form-input" autocomplete="address-level1" placeholder="e.g. Texas, USA &middot; London, UK">
               </div>
               <div class="form-group full">
-                <label for="deployments">Annual Home Assistant Deployments *</label>
+                <label for="deployments">Role / Annual Home Assistant Deployments *</label>
                 <select id="deployments" name="deployments" class="form-select" required>
-                  <option value="" disabled selected>Select deployment volume...</option>
-                  <option value="1–5/yr">1&ndash;5 installations / year</option>
-                  <option value="6–20/yr">6&ndash;20 installations / year</option>
-                  <option value="20+/yr">20+ installations / year</option>
+                  <option value="" disabled selected>Select role or volume...</option>
+                  <option value="Creator / Reviewer">Creator / Reviewer (30-day test key)</option>
+                  <option value="1–5/yr">Integrator: 1&ndash;5 installations / year</option>
+                  <option value="6–20/yr">Integrator: 6&ndash;20 installations / year</option>
+                  <option value="20+/yr">Integrator: 20+ installations / year</option>
                 </select>
               </div>
             </div>

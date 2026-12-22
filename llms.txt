@@ -3,11 +3,12 @@
 > Multi-Room Offline Voice OS for Home Assistant — Zero Cloud Fees. Zero APK/MDM Headaches. Built for Integrators.
 
 Website: https://davinder-hub.github.io/hearthmind-leo-site/
+Demo Video (YouTube): https://www.youtube.com/watch?v=7UeVyXi_u3I
 Contact: hearthmindai@gmail.com
 Release: January v1.3.0 Rollout
 
 ## Overview
-Hearthmind Leo v1.3.0 is a 100% offline, on-premise multi-room voice control platform built exclusively for Home Assistant integrators across the US, UK, Canada, EU, and AU/NZ. It runs completely locally on wired LAN with zero cloud dependency, zero recurring monthly API fees, and zero audio stored on disk.
+Hearthmind Leo v1.3.0 is a software-only, 100% offline, on-premise multi-room voice OS built exclusively for Home Assistant. Bring your own Ubuntu 24.04 PC with a 4 GB VRAM dedicated GPU — plug-and-play setup in minutes with zero cloud dependency, zero recurring monthly API fees, and zero audio stored on disk. Built primarily for Home Assistant integrators (US, UK, Canada, EU, AU/NZ), with 30-day Showroom NFR / test licenses available for integrators and reviewers.
 
 ## Key Capabilities
 - **Up to 16 Rooms via Browser (`/satellite`):** Runs directly on Android, iPad, and FireOS wall tablets over local TLS with zero custom APK or MDM maintenance.
@@ -18,12 +19,13 @@ Hearthmind Leo v1.3.0 is a 100% offline, on-premise multi-room voice control pla
 
 ## Total Cost Comparison (3-Year TCO)
 - **Josh.ai (3-Yr TCO):** $5,660
-- **Hearthmind Leo v1.3.0 Client All-In:** $2,500–$2,986 ($0/month forever)
-- **Founding Partner Integrator Margin:** 52.8%–60.5% on the first 10 paid homes
+- **Hearthmind Leo v1.3.0 Turnkey Client Range:** ~$2,500–$3,000 (typical turnkey client quote: your Ubuntu PC + Leo software license + integrator install) · $0/month forever
+- **Founding Partner Margin:** 52.8%–60.5% on the integrator's turnkey deployment (first 10 paid homes)
 - **Showroom Evaluation:** 30-Day Showroom NFR license ($0)
-- **Note:** The Founding Partner wholesale schedule is shared privately during a 10-minute unplugged live demo.
+- **Note:** Wholesale software pricing is shared privately during a 10-minute unplugged live demo.
 
 ## Standard Hardware Specification (Single Fixed Spec)
+Software-only offline license — bring your own Ubuntu 24.04 PC with a 4 GB VRAM dedicated GPU.
 - **Processor:** 6-core / 12-thread x86_64 CPU
 - **Memory:** 16 GB RAM
 - **Graphics:** 4 GB VRAM dedicated GPU (Vulkan / CUDA)
