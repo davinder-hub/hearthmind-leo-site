@@ -17,6 +17,7 @@
   <meta property="og:description" content="Multi-room offline voice OS for Home Assistant integrators. Zero cloud fees, zero APK/MDM headaches, up to 16 rooms via browser /satellite.">
   <meta property="og:url" content="https://davinder-hub.github.io/hearthmind-leo-site/">
   <meta property="og:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:image:alt" content="Hearthmind Leo v1.3.0 offline multi-room voice OS running with Airplane Mode ON">
@@ -51,13 +52,13 @@
           "lowPrice": "2500",
           "highPrice": "3000",
           "offerCount": "1",
-          "description": "Typical turnkey client quote (~$2,500–$3,000 including your Ubuntu PC, Leo software license, and integrator install) with $0/month recurring cloud fees. Founding Partner 30-Day Showroom NFR available for $0."
+          "description": "Typical turnkey client quote (~$2,500–$3,000: your Ubuntu PC + your install + Leo software license — NOT software price alone) with $0/month recurring cloud fees. Founding Partner 30-Day Showroom NFR available for $0."
         },
         "featureList": [
           "100% offline multi-room voice control for Home Assistant",
-          "Up to 16 rooms via browser /satellite on Android, iPad, and FireOS wall tablets",
+          "Up to 16 active voice rooms via browser (/satellite) on Android, iPad, and FireOS wall tablets",
           "Zero custom APK or MDM maintenance",
-          "Verified on 531+ Home Assistant entities across 20 scoped rooms",
+          "Verified on 531+ Home Assistant entities across 20 synced Home Assistant areas (up to 16 active voice rooms via /satellite)",
           "Fail-closed hard-blocks on locks, alarms, and garage/gate barriers",
           "Offline hardware-bound perpetual license"
         ],
@@ -73,7 +74,7 @@
         "name": "Hearthmind Leo v1.3.0 — 100% Offline Home Assistant Voice OS Demo",
         "description": "62-second offline demo recorded on Ubuntu 24.04 LTS with Airplane Mode enabled: Control Center overview, instant local light control, live Home Assistant weather, negation guard, and fail-closed lock policy.",
         "thumbnailUrl": "https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg",
-        "uploadDate": "2026-12-22",
+        "uploadDate": "2026-12-22T12:12:51Z",
         "duration": "PT1M2S",
         "embedUrl": "https://www.youtube.com/embed/7UeVyXi_u3I",
         "contentUrl": "https://www.youtube.com/watch?v=7UeVyXi_u3I"
@@ -111,6 +112,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Book a 10-minute unplugged live demo and request a 30-Day Showroom NFR license ($0)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do tablet TLS, Home Assistant updates, and hardware transfers work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each wall tablet needs only a one-time trust install of your local ca.crt certificate for browser microphone access over local LAN. Leo connects via Home Assistant's standard local REST/token API, so routine HA updates keep working without custom integrations. If an appliance PC needs replacement, email hearthmindai@gmail.com for direct founder support to transfer your offline hardware-bound license."
             }
           }
         ]
@@ -1384,7 +1393,7 @@
           </p>
           <div class="hero-actions">
             <a href="#request-form" class="btn btn-primary">Book 10-Min Unplugged Demo &amp; 30-Day Showroom NFR ($0)</a>
-            <a href="#demo" class="btn btn-glass">Watch 61s Proof &darr;</a>
+            <a href="#demo" class="btn btn-glass">Watch 62s Proof &darr;</a>
           </div>
           <p class="hero-note">
             Software-only &middot; Bring your own 4 GB VRAM Ubuntu PC &middot; Plug-and-play setup in minutes (no Docker/YAML glue) &middot; 30-day test / Showroom NFR ($0)
@@ -1405,7 +1414,7 @@
                   Offline Verification Reel &mdash; v1.3.0
                 </span>
                 <span class="cinema-bar-right">
-                  <span>AIRPLANE MODE ON &middot; 1080p &middot; 1:01</span>
+                  <span>AIRPLANE MODE ON &middot; 1080p &middot; 1:02</span>
                   <a href="https://www.youtube.com/watch?v=7UeVyXi_u3I" target="_blank" rel="noopener noreferrer" class="yt-link">Watch on YouTube &nearr;</a>
                 </span>
               </div>
@@ -1420,7 +1429,7 @@
 
           <!-- Pill-Style Chapter Buttons -->
           <div class="chapter-pills" role="group" aria-label="Demo chapters">
-            <button type="button" class="chapter-btn active" data-time="0" data-caption="Offline Control Center — 531/549 entities, 20 rooms, Airplane Mode ON">
+            <button type="button" class="chapter-btn active" data-time="0" data-caption="Offline Control Center — 531/549 entities, 20 synced Home Assistant areas (up to 16 active voice rooms via /satellite), Airplane Mode ON">
               <span class="c-time">0:00</span> Control Center
             </button>
             <button type="button" class="chapter-btn" data-time="7" data-caption="Instant Local Light Control — 17 Living Room lights toggled offline">
@@ -1439,7 +1448,7 @@
               <span class="c-time">0:57</span> Airplane Mode Proof
             </button>
           </div>
-          <p class="chapter-caption" id="chapter-caption">Offline Control Center &mdash; 531/549 entities, 20 rooms, Airplane Mode ON</p>
+          <p class="chapter-caption" id="chapter-caption">Offline Control Center &mdash; 531/549 entities, 20 synced Home Assistant areas (up to 16 active voice rooms via /satellite), Airplane Mode ON</p>
 
           <!-- Key Proof Strip -->
           <div class="metrics-strip">
@@ -1456,7 +1465,7 @@
               <div class="metric-lbl">Zero Cloud Fees</div>
             </div>
             <div class="metric-cell">
-              <div class="metric-val">52.8%&ndash;60.5%</div>
+              <div class="metric-val">50%+</div>
               <div class="metric-lbl">Founding Partner Margin</div>
             </div>
           </div>
@@ -1480,7 +1489,7 @@
           <article class="bento-tile bento-wide specular reveal">
             <div>
               <span class="bento-index">01 &middot; MULTI-ROOM</span>
-              <h3>Up to 16 Rooms via Browser (/satellite)</h3>
+              <h3>Up to 16 Active Voice Rooms via Browser (/satellite)</h3>
               <p>
                 Runs on Android, iPad, and FireOS wall tablets over local TLS with zero custom APK or MDM maintenance. Add, rename, and scope rooms directly from the local Control Center.
               </p>
@@ -1528,7 +1537,7 @@
               <span class="bento-index">02 &middot; ON-DEVICE</span>
               <h3>Dedicated 4 GB VRAM Local Engine</h3>
               <p>
-                Instant local device control and smooth on-device responses with zero cloud dependency. Verified on 531+ Home Assistant entities across 20 scoped rooms.
+                Instant local device control and smooth on-device responses with zero cloud dependency. Verified on 531+ Home Assistant entities across 20 synced Home Assistant areas (up to 16 active voice rooms via /satellite).
               </p>
             </div>
             <div class="bento-visual" aria-hidden="true">
@@ -1616,6 +1625,7 @@
               <li><span class="cmp-k">Safety Policy</span><span class="cmp-v">Cloud policy</span></li>
               <li><span class="cmp-k">Vendor Continuity</span><span class="cmp-v">Requires active cloud</span></li>
             </ul>
+            <p style="margin-top:16px; font-size:0.75rem; color:var(--text-dim);">*Typical multi-room estimate including recurring subscriptions.</p>
           </div>
 
           <!-- Right Elevated Panel: Hearthmind Leo v1.3.0 -->
@@ -1626,7 +1636,7 @@
                 <span class="cmp-tag">TURNKEY CLIENT RANGE</span>
               </div>
               <div class="cmp-price">~$2,500&ndash;$3,000</div>
-              <div class="cmp-price-sub">Typical turnkey client quote (your Ubuntu PC + Leo software license + integrator install) &middot; $0/mo forever</div>
+              <div class="cmp-price-sub">Typical turnkey client quote (your Ubuntu PC + your install + Leo software license &mdash; NOT software price alone) &middot; $0/mo forever</div>
             </div>
             <ul class="cmp-list">
               <li><span class="cmp-k">Cloud Dependency</span><span class="cmp-v">100% Offline, local LAN</span></li>
@@ -1640,7 +1650,7 @@
 
         <div class="margin-banner specular reveal">
           <div>
-            <div class="margin-stat">52.8%&ndash;60.5% Founding Partner Margin</div>
+            <div class="margin-stat">50%+ Founding Partner Margin</div>
             <div class="margin-sub">Applies to the integrator&rsquo;s turnkey deployment (first 10 paid homes) &middot; 30-Day Showroom NFR ($0). Wholesale software pricing is shared privately during the 10-min live demo.</div>
           </div>
           <a href="#request-form" class="btn btn-primary">Book 10-Min Demo &rarr;</a>
@@ -1693,7 +1703,7 @@
         </div>
 
         <div class="scope-strip reveal">
-          <div><strong>Scope:</strong> Home Assistant only &middot; English-only &middot; Ubuntu 24.04 LTS &middot; Offline hardware-bound licensing &middot; January v1.3.0 Rollout.</div>
+          <div><strong>Scope:</strong> Home Assistant only &middot; English-only &middot; Ubuntu 24.04 LTS &middot; Offline hardware-bound licensing &middot; v1.3.0 ready now for 30-Day Showroom NFR testing &middot; January Partner Rollout.</div>
           <div><strong>Future modules:</strong> Optional Voice ID &amp; Memory (upcoming Pro tier) and local Vision (upcoming Ultra tier).</div>
         </div>
       </div>
@@ -1755,6 +1765,18 @@
               </div>
             </div>
           </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do tablet TLS, Home Assistant updates, and hardware transfers work?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Each wall tablet needs only a one-time trust install of your local <span class="mono">ca.crt</span> certificate for browser microphone access over local LAN. Leo connects via Home Assistant&rsquo;s standard local REST/token API, so routine HA updates keep working cleanly. If an appliance PC needs replacement, email <a href="mailto:hearthmindai@gmail.com" style="color:var(--text-primary); text-decoration:underline;">hearthmindai@gmail.com</a> for direct founder support to transfer your offline hardware-bound license.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1787,7 +1809,7 @@
                 <input type="text" id="company" name="company" class="form-input" autocomplete="organization" placeholder="Apex Smart Systems or YouTube channel">
               </div>
               <div class="form-group">
-                <label for="email">Work Email *</label>
+                <label for="email">Email *</label>
                 <input type="email" id="email" name="email" class="form-input" required autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="alex@apexsmart.com">
               </div>
               <div class="form-group">
@@ -1820,7 +1842,7 @@
   <footer>
     <div class="container">
       <div class="footer-inner">
-        <span>&copy; 2026 Hearthmind Leo &middot; <a href="mailto:hearthmindai@gmail.com" style="color:inherit; text-decoration:none;">hearthmindai@gmail.com</a></span>
+        <span>Built by Davinder Verma &middot; Direct founder engineering support &middot; <a href="mailto:hearthmindai@gmail.com" style="color:inherit; text-decoration:none;">hearthmindai@gmail.com</a></span>
         <div class="footer-links">
           <a href="#demo">Demo</a>
           <a href="#architecture">Architecture</a>

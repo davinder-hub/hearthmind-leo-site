@@ -5,22 +5,22 @@
 Website: https://davinder-hub.github.io/hearthmind-leo-site/
 Demo Video (YouTube): https://www.youtube.com/watch?v=7UeVyXi_u3I
 Contact: hearthmindai@gmail.com
-Release: January v1.3.0 Rollout
+Release: v1.3.0 ready now for 30-Day Showroom NFR testing · January Partner Rollout.
 
 ## Overview
 Hearthmind Leo v1.3.0 is a software-only, 100% offline, on-premise multi-room voice OS built exclusively for Home Assistant. Bring your own Ubuntu 24.04 PC with a 4 GB VRAM dedicated GPU — plug-and-play setup in minutes with zero cloud dependency, zero recurring monthly API fees, and zero audio stored on disk. Built primarily for Home Assistant integrators (US, UK, Canada, EU, AU/NZ), with 30-day Showroom NFR / test licenses available for integrators and reviewers.
 
 ## Key Capabilities
-- **Up to 16 Rooms via Browser (`/satellite`):** Runs directly on Android, iPad, and FireOS wall tablets over local TLS with zero custom APK or MDM maintenance.
-- **Dedicated 4 GB VRAM Local Engine:** Instant local device control and smooth on-device responses with zero cloud dependency. Verified on 531+ Home Assistant entities across 20 scoped rooms.
+- **Up to 16 Active Voice Rooms via Browser (`/satellite`):** Runs directly on Android, iPad, and FireOS wall tablets over local TLS with zero custom APK or MDM maintenance.
+- **Dedicated 4 GB VRAM Local Engine:** Instant local device control and smooth on-device responses with zero cloud dependency. Verified on 531+ Home Assistant entities across 20 synced Home Assistant areas (up to 16 active voice rooms via `/satellite`).
 - **Fail-Closed Safety by Default:** Deterministic negation handling prevents unintended state changes. Security locks, alarms, and garage/gate barriers are permanently hard-blocked from voice control.
 - **Offline Web Control Center:** Local browser console with one-click Home Assistant sync, per-room allow/block controls, and zero-audio diagnostics.
 - **Perpetual Hardware-Bound Licensing:** Every installation uses an offline, hardware-bound perpetual license. Even with no internet connection or vendor servers, client homes continue running indefinitely.
 
 ## Total Cost Comparison (3-Year TCO)
-- **Josh.ai (3-Yr TCO):** $5,660
-- **Hearthmind Leo v1.3.0 Turnkey Client Range:** ~$2,500–$3,000 (typical turnkey client quote: your Ubuntu PC + Leo software license + integrator install) · $0/month forever
-- **Founding Partner Margin:** 52.8%–60.5% on the integrator's turnkey deployment (first 10 paid homes)
+- **Josh.ai (3-Yr TCO):** $5,660 (*Typical multi-room estimate including recurring subscriptions.)
+- **Hearthmind Leo v1.3.0 Turnkey Client Range:** ~$2,500–$3,000 (typical turnkey client quote: your Ubuntu PC + your install + Leo software license — NOT software price alone) · $0/month forever
+- **Founding Partner Margin:** 50%+ Founding Partner Margin on the integrator's turnkey deployment (first 10 paid homes)
 - **Showroom Evaluation:** 30-Day Showroom NFR license ($0)
 - **Note:** Wholesale software pricing is shared privately during a 10-minute unplugged live demo.
 
@@ -33,7 +33,7 @@ Software-only offline license — bring your own Ubuntu 24.04 PC with a 4 GB VRA
 - **Storage & Network:** 20 GB free SSD space, wired local LAN (no internet required)
 
 ## Scope & Roadmap
-- **Scope:** Home Assistant only · English-only · Ubuntu 24.04 LTS · Offline hardware-bound licensing · January v1.3.0 Rollout.
+- **Scope:** Home Assistant only · English-only · Ubuntu 24.04 LTS · Offline hardware-bound licensing · v1.3.0 ready now for 30-Day Showroom NFR testing · January Partner Rollout.
 - **Future Modules:** Optional Voice ID & Memory (upcoming Pro tier) and local Vision (upcoming Ultra tier).
 
 ## Frequently Asked Questions
@@ -41,3 +41,7 @@ Software-only offline license — bring your own Ubuntu 24.04 PC with a 4 GB VRA
 - **What if Hearthmind shuts down tomorrow?** Every home runs on a 100% offline, hardware-bound perpetual license. With zero cloud dependency, your client's home keeps running indefinitely.
 - **Do clients pay monthly fees?** $0/month forever. Zero cloud subscriptions and zero recurring API fees.
 - **How do I test before selling?** Book a 10-minute unplugged live demo and request a 30-Day Showroom NFR license ($0) by contacting hearthmindai@gmail.com or submitting the request form on the website.
+- **How do tablet TLS, Home Assistant updates, and hardware transfers work?** Each wall tablet needs only a one-time trust install of your local `ca.crt` certificate for browser microphone access over local LAN. Leo connects via Home Assistant's standard local REST/token API, so routine HA updates keep working cleanly. For replacement hardware license transfers, email hearthmindai@gmail.com for direct founder support.
+
+## Maintainer
+Built by Davinder Verma · Direct founder engineering support · hearthmindai@gmail.com
