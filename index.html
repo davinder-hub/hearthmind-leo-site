@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hearthmind Leo v1.3.0 — Offline Multi-Room Voice OS for Home Assistant</title>
+  <title>Hearthmind Leo v1.3.1 — Offline Multi-Room Voice OS for Home Assistant</title>
   <meta name="description" content="Unplug the internet. Nothing breaks. Multi-room offline voice OS for Home Assistant integrators — zero cloud fees, zero APK/MDM headaches, up to 16 rooms via browser.">
   <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://davinder-hub.github.io/hearthmind-leo-site/">
@@ -13,7 +13,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hearthmind Leo">
-  <meta property="og:title" content="Hearthmind Leo v1.3.0 — Unplug the Internet. Nothing Breaks.">
+  <meta property="og:title" content="Hearthmind Leo v1.3.1 — Unplug the Internet. Nothing Breaks.">
   <meta property="og:description" content="Multi-room offline voice OS for Home Assistant integrators. Zero cloud fees, zero APK/MDM headaches, up to 16 rooms via browser /satellite.">
   <meta property="og:url" content="https://davinder-hub.github.io/hearthmind-leo-site/">
   <meta property="og:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
@@ -24,7 +24,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hearthmind Leo v1.3.0 — Offline Voice OS for Home Assistant">
+  <meta name="twitter:title" content="Hearthmind Leo v1.3.1 — Offline Voice OS for Home Assistant">
   <meta name="twitter:description" content="Software-only offline multi-room voice OS for Home Assistant. Zero cloud fees, runs on your own 4 GB VRAM Ubuntu PC.">
   <meta name="twitter:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
 
@@ -41,7 +41,7 @@
       {
         "@type": "SoftwareApplication",
         "name": "Hearthmind Leo",
-        "softwareVersion": "1.3.0",
+        "softwareVersion": "1.3.1",
         "applicationCategory": "HomeAutomationApplication",
         "operatingSystem": "Ubuntu 24.04 LTS (64-bit)",
         "url": "https://davinder-hub.github.io/hearthmind-leo-site/",
@@ -1222,6 +1222,19 @@
       transform: translateY(0);
     }
 
+    .mobile-sticky-cta {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 90;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(10, 10, 12, 0.94);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .reveal {
@@ -1298,7 +1311,7 @@
         font-size: 0.71rem;
       }
       .cinema-section {
-        padding: 12px 0 76px;
+        padding: 12px 0 64px;
       }
       .cinema-frame {
         border-radius: 16px;
@@ -1306,6 +1319,37 @@
       }
       .cinema-inner {
         border-radius: 12px;
+      }
+      .cinema-bar {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 10px 14px;
+        font-size: 0.72rem;
+      }
+      .nav-cta,
+      .btn,
+      .chapter-btn,
+      .faq-trigger {
+        min-height: 44px;
+      }
+      .nav-cta {
+        display: inline-flex;
+        align-items: center;
+        padding: 8px 14px;
+      }
+      .yt-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
+      }
+      .walkthrough-block {
+        margin-top: 28px;
+      }
+      .mobile-sticky-cta {
+        display: flex;
+      }
+      body {
+        padding-bottom: 74px;
       }
       .metrics-strip {
         grid-template-columns: repeat(2, 1fr);
@@ -1360,7 +1404,7 @@
             <path d="M6.5 6.8V17.2M12 6.8V17.2M6.5 12H12M12 12L17.5 6.8V17.2" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
           Hearthmind Leo
-          <span class="brand-ver">v1.3.0</span>
+          <span class="brand-ver">v1.3.1</span>
         </a>
 
         <nav class="nav-links" aria-label="Primary">
@@ -1385,18 +1429,19 @@
         <div class="hero-inner reveal in-view">
           <div class="status-pill">
             <span class="status-dot"></span>
-            v1.3.0 &middot; 100% Offline Multi-Room Voice OS
+            v1.3.1 &middot; 100% Offline Multi-Room Voice OS
           </div>
           <h1>Unplug the Internet.<br>Nothing Breaks.</h1>
           <p class="hero-sub">
             Multi-Room Offline Voice OS for Home Assistant &mdash; Zero Cloud Fees. Zero APK/MDM Headaches. Built for Integrators.
           </p>
           <div class="hero-actions">
-            <a href="#request-form" class="btn btn-primary">Book 10-Min Unplugged Demo &amp; 30-Day Showroom NFR ($0)</a>
-            <a href="#demo" class="btn btn-glass">Watch 62s Proof &darr;</a>
+            <a href="#request-form" class="btn btn-primary">Request 30-Day Showroom / Bench NFR &mdash; $0</a>
+            <a href="#walkthrough" class="btn btn-glass">Watch 1:38 Setup Walkthrough &darr;</a>
+            <a href="#demo" class="btn btn-glass">62s Unplugged Proof &darr;</a>
           </div>
           <p class="hero-note">
-            Software-only &middot; Bring your own 4 GB VRAM Ubuntu PC &middot; Plug-and-play setup in minutes (no Docker/YAML glue) &middot; 30-day test / Showroom NFR ($0)
+            Ubuntu 24.04 LTS &middot; 16 GB RAM &middot; 4 GB VRAM GPU &middot; 20 GB SSD &middot; Up to 16 Browser <span class="mono">/satellite</span> Rooms &middot; $0/mo Forever &middot; Safety-First (Locks/Alarms/Garages Hard-Blocked by Default)
           </p>
         </div>
       </div>
@@ -1449,6 +1494,32 @@
             </button>
           </div>
           <p class="chapter-caption" id="chapter-caption">Offline Control Center &mdash; 531/549 entities, 20 synced Home Assistant areas (up to 16 active voice rooms via /satellite), Airplane Mode ON</p>
+
+          <!-- Key Proof Strip -->
+          <div class="walkthrough-block" id="walkthrough" style="margin-top: 36px;">
+            <div class="cinema-frame">
+              <div class="cinema-inner">
+                <div class="cinema-bar">
+                  <span class="cinema-bar-left">
+                    <span class="status-dot"></span>
+                    Under-2-Minute Setup Walkthrough (v1.3.1)
+                  </span>
+                  <span class="cinema-bar-right">
+                    <span>WAN OFF &middot; 1080p &middot; 1:38</span>
+                  </span>
+                </div>
+                <div class="video-aspect">
+                  <video id="walkthrough-video" controls playsinline preload="metadata">
+                    <source src="./assets/hearthmind-leo-v1.3.1-walkthrough.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </div>
+            <p class="chapter-caption" style="margin-top: 12px;">
+              Clean Ubuntu 24.04 LTS install &amp; offline activation &rarr; Control Center <span class="mono">8090</span> (Entry PIN + Home Assistant token sync) &rarr; browser <span class="mono">/satellite</span> pairing &rarr; live local Kitchen light toggle.
+            </p>
+          </div>
 
           <!-- Key Proof Strip -->
           <div class="metrics-strip">
@@ -1606,7 +1677,7 @@
           <span class="section-kicker">Total Cost of Ownership</span>
           <h2 class="section-title">Built for client longevity. Priced for integrator margin.</h2>
           <p class="section-desc">
-            A direct 3-year ownership comparison between cloud-tethered voice ecosystems and Hearthmind Leo v1.3.0.
+            A direct 3-year ownership comparison between cloud-tethered voice ecosystems and Hearthmind Leo v1.3.1.
           </p>
         </div>
 
@@ -1632,7 +1703,7 @@
           <div class="cmp-panel cmp-elevated reveal">
             <div>
               <div class="cmp-label">
-                <span>Hearthmind Leo v1.3.0</span>
+                <span>Hearthmind Leo v1.3.1</span>
                 <span class="cmp-tag">TURNKEY CLIENT RANGE</span>
               </div>
               <div class="cmp-price">~$2,500&ndash;$3,000</div>
@@ -1703,8 +1774,7 @@
         </div>
 
         <div class="scope-strip reveal">
-          <div><strong>Scope:</strong> Home Assistant only &middot; English-only &middot; Ubuntu 24.04 LTS &middot; Offline hardware-bound licensing &middot; v1.3.0 ready now for 30-Day Showroom NFR testing &middot; January Partner Rollout.</div>
-          <div><strong>Future modules:</strong> Optional Voice ID &amp; Memory (upcoming Pro tier) and local Vision (upcoming Ultra tier).</div>
+          <div><strong>Scope:</strong> Home Assistant only &middot; English-only &middot; Ubuntu 24.04 LTS &middot; 16 GB RAM &middot; 4 GB VRAM GPU &middot; 20 GB SSD &middot; Up to 16 browser <span class="mono">/satellite</span> rooms &middot; $0/mo forever &middot; Safety-first (locks, alarms &amp; garages hard-blocked by default) &middot; v1.3.1 ready now for 30-day showroom or bench NFR ($0).</div>
         </div>
       </div>
     </section>
@@ -1793,12 +1863,12 @@
             </p>
             <div class="cta-direct">
               Direct email:<br>
-              <a href="mailto:hearthmindai@gmail.com?subject=Hearthmind%20Leo%20v1.3.0%20-%20Unplugged%20Demo%20%26%20NFR">hearthmindai@gmail.com</a>
+              <a href="mailto:hearthmindai@gmail.com?subject=Hearthmind%20Leo%20v1.3.1%20-%20Unplugged%20Demo%20%26%20NFR">hearthmindai@gmail.com</a>
             </div>
           </div>
 
           <form class="form-card specular" id="pilot-form" action="https://formspree.io/f/mbgobbba" method="POST">
-            <input type="hidden" name="_subject" value="Hearthmind Leo v1.3.0 - 10-Min Demo & 30-Day Showroom NFR">
+            <input type="hidden" name="_subject" value="Hearthmind Leo v1.3.1 - 10-Min Demo & 30-Day Showroom NFR">
             <div class="form-grid">
               <div class="form-group">
                 <label for="name">Your Name *</label>
@@ -1853,6 +1923,10 @@
       </div>
     </div>
   </footer>
+
+  <div class="mobile-sticky-cta">
+    <a href="#request-form" class="btn btn-primary" style="width:100%; min-height:46px; font-size:0.86rem; text-align:center;">Request 30-Day Showroom / Bench NFR &mdash; $0</a>
+  </div>
 
   <script>
     // 1. Subtle IntersectionObserver scroll reveal (respects prefers-reduced-motion)
