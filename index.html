@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hearthmind Leo v1.3.1 — Offline Multi-Room Voice OS for Home Assistant</title>
+  <title>Hearthmind Leo — Offline Multi-Room Voice OS for Home Assistant</title>
   <meta name="description" content="Unplug the internet. Nothing breaks. Multi-room offline voice OS for Home Assistant integrators — zero cloud fees, zero APK/MDM headaches, up to 16 rooms via browser.">
   <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://davinder-hub.github.io/hearthmind-leo-site/">
@@ -13,20 +13,20 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hearthmind Leo">
-  <meta property="og:title" content="Hearthmind Leo v1.3.1 — Unplug the Internet. Nothing Breaks.">
+  <meta property="og:title" content="Hearthmind Leo — Unplug the Internet. Nothing Breaks.">
   <meta property="og:description" content="Multi-room offline voice OS for Home Assistant integrators. Zero cloud fees, zero APK/MDM headaches, up to 16 rooms via browser /satellite.">
   <meta property="og:url" content="https://davinder-hub.github.io/hearthmind-leo-site/">
-  <meta property="og:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
+  <meta property="og:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
-  <meta property="og:image:alt" content="Hearthmind Leo v1.3.0 offline multi-room voice OS running with Airplane Mode ON">
+  <meta property="og:image:alt" content="Hearthmind Leo offline multi-room voice OS running with Airplane Mode ON">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hearthmind Leo v1.3.1 — Offline Voice OS for Home Assistant">
+  <meta name="twitter:title" content="Hearthmind Leo — Offline Voice OS for Home Assistant">
   <meta name="twitter:description" content="Software-only offline multi-room voice OS for Home Assistant. Zero cloud fees, runs on your own 4 GB VRAM Ubuntu PC.">
-  <meta name="twitter:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg">
+  <meta name="twitter:image" content="https://davinder-hub.github.io/hearthmind-leo-site/demo-poster.jpg">
 
   <!-- Typography: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,7 +41,6 @@
       {
         "@type": "SoftwareApplication",
         "name": "Hearthmind Leo",
-        "softwareVersion": "1.3.1",
         "applicationCategory": "HomeAutomationApplication",
         "operatingSystem": "Ubuntu 24.04 LTS (64-bit)",
         "url": "https://davinder-hub.github.io/hearthmind-leo-site/",
@@ -71,9 +70,9 @@
       },
       {
         "@type": "VideoObject",
-        "name": "Hearthmind Leo v1.3.0 — 100% Offline Home Assistant Voice OS Demo",
+        "name": "Hearthmind Leo — 100% Offline Home Assistant Voice OS Demo",
         "description": "62-second offline demo recorded on Ubuntu 24.04 LTS with Airplane Mode enabled: Control Center overview, instant local light control, live Home Assistant weather, negation guard, and fail-closed lock policy.",
-        "thumbnailUrl": "https://davinder-hub.github.io/hearthmind-leo-site/demo-poster-v1.3.0.jpg",
+        "thumbnailUrl": "https://davinder-hub.github.io/hearthmind-leo-site/demo-poster.jpg",
         "uploadDate": "2026-12-22T12:12:51Z",
         "duration": "PT1M2S",
         "embedUrl": "https://www.youtube.com/embed/7UeVyXi_u3I",
@@ -604,6 +603,285 @@
       font-size: 0.73rem;
       color: var(--text-dim);
       min-height: 1.4em;
+    }
+
+    /* Stitch Obsidian Precision Walkthrough Section */
+    .wt-block {
+      margin-top: 40px;
+      max-width: 100%;
+    }
+
+    .wt-scrubber {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 4px;
+      padding: 10px 14px;
+      background: #08080A;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .wt-seg {
+      position: relative;
+      height: 18px;
+      display: flex;
+      align-items: center;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .wt-seg-track {
+      position: relative;
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+      transition: height 0.16s var(--ease-out), background 0.16s var(--ease-out);
+    }
+
+    .wt-seg:hover .wt-seg-track,
+    .wt-seg.active .wt-seg-track {
+      height: 5px;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .wt-seg-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 0%;
+      background: #FFFFFF;
+      border-radius: 999px;
+      transition: width 0.12s linear;
+    }
+
+    .wt-caption-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px;
+      background: var(--surface-1);
+      border-top: 1px solid var(--border-soft);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .wt-caption-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .wt-caption-badge {
+      flex-shrink: 0;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-mid);
+      color: var(--text-primary);
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+    }
+
+    .wt-caption-text {
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .wt-caption-count {
+      flex-shrink: 0;
+      color: var(--text-dim);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+    }
+
+    .wt-chapters-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 16px 2px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+
+    .wt-chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .wt-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-height: 76px;
+      padding: 13px 14px 13px 16px;
+      border-radius: 10px;
+      background: var(--surface-1);
+      border: 1px solid var(--border-soft);
+      border-top-color: var(--border-mid);
+      color: var(--text-muted);
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      overflow: hidden;
+      transition: background 0.18s var(--ease-out), border-color 0.18s var(--ease-out), transform 0.18s var(--ease-out);
+    }
+
+    .wt-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px auto 10px 0;
+      width: 2px;
+      border-radius: 2px;
+      background: transparent;
+      transition: background 0.18s var(--ease-out);
+    }
+
+    .wt-card:hover {
+      background: var(--surface-2);
+      border-color: var(--border-specular);
+      transform: translateY(-1px);
+    }
+
+    .wt-card.active {
+      background: var(--surface-3);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .wt-card.active::before {
+      background: #FFFFFF;
+    }
+
+    .wt-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .wt-card-time {
+      font-family: var(--font-mono);
+      font-size: 0.70rem;
+      font-weight: 500;
+      color: var(--text-dim);
+      letter-spacing: 0.02em;
+    }
+
+    .wt-card.active .wt-card-time {
+      color: var(--text-primary);
+    }
+
+    .wt-card-idx {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      color: var(--text-dim);
+      opacity: 0.7;
+    }
+
+    .wt-card-title {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      line-height: 1.28;
+    }
+
+    .wt-card.active .wt-card-title {
+      color: var(--text-primary);
+    }
+
+    .wt-card-desc {
+      font-size: 0.73rem;
+      color: var(--text-dim);
+      line-height: 1.35;
+    }
+
+    .wt-card.active .wt-card-desc {
+      color: var(--text-muted);
+    }
+
+    .wt-spec-footer {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      margin-top: 12px;
+      background: var(--border-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .wt-spec-item {
+      padding: 10px 14px;
+      background: var(--surface-1);
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      color: var(--text-muted);
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    @media (max-width: 767px) {
+      .wt-scrubber {
+        gap: 3px;
+        padding: 10px 10px;
+      }
+
+      .wt-seg {
+        height: 26px;
+      }
+
+      .wt-caption-strip {
+        padding: 9px 12px;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .wt-caption-text {
+        white-space: normal;
+        font-size: 0.70rem;
+      }
+
+      .wt-chapter-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 10px;
+        padding: 2px 2px 8px;
+        scrollbar-width: none;
+      }
+
+      .wt-chapter-grid::-webkit-scrollbar {
+        display: none;
+      }
+
+      .wt-card {
+        flex: 0 0 78%;
+        min-height: 82px;
+        scroll-snap-align: start;
+        padding: 12px 14px 12px 16px;
+      }
+
+      .wt-spec-footer {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .wt-spec-item {
+        font-size: 0.68rem;
+        padding: 9px 10px;
+      }
     }
 
     /* Key Stats Strip */
@@ -1404,7 +1682,6 @@
             <path d="M6.5 6.8V17.2M12 6.8V17.2M6.5 12H12M12 12L17.5 6.8V17.2" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
           Hearthmind Leo
-          <span class="brand-ver">v1.3.1</span>
         </a>
 
         <nav class="nav-links" aria-label="Primary">
@@ -1429,7 +1706,7 @@
         <div class="hero-inner reveal in-view">
           <div class="status-pill">
             <span class="status-dot"></span>
-            v1.3.1 &middot; 100% Offline Multi-Room Voice OS
+            100% Offline Multi-Room Voice OS
           </div>
           <h1>Unplug the Internet.<br>Nothing Breaks.</h1>
           <p class="hero-sub">
@@ -1437,7 +1714,7 @@
           </p>
           <div class="hero-actions">
             <a href="#request-form" class="btn btn-primary">Request 30-Day Showroom / Bench NFR &mdash; $0</a>
-            <a href="#walkthrough" class="btn btn-glass">Watch 1:38 Setup Walkthrough &darr;</a>
+            <a href="#walkthrough" class="btn btn-glass">Watch 2:34 Setup Walkthrough &darr;</a>
             <a href="#demo" class="btn btn-glass">62s Unplugged Proof &darr;</a>
           </div>
           <p class="hero-note">
@@ -1456,7 +1733,7 @@
               <div class="cinema-bar">
                 <span class="cinema-bar-left">
                   <span class="status-dot"></span>
-                  Offline Verification Reel &mdash; v1.3.0
+                  Offline Verification Reel
                 </span>
                 <span class="cinema-bar-right">
                   <span>AIRPLANE MODE ON &middot; 1080p &middot; 1:02</span>
@@ -1464,8 +1741,8 @@
                 </span>
               </div>
               <div class="video-aspect">
-                <video id="demo-video" controls playsinline preload="metadata" poster="./demo-poster-v1.3.0.jpg">
-                  <source src="./hearthmind-leo-v1.3.0-offline-demo.mp4" type="video/mp4">
+                <video id="demo-video" controls playsinline webkit-playsinline preload="metadata" poster="./demo-poster.jpg">
+                  <source src="./hearthmind-leo-offline-demo.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
               </div>
@@ -1495,30 +1772,103 @@
           </div>
           <p class="chapter-caption" id="chapter-caption">Offline Control Center &mdash; 531/549 entities, 20 synced Home Assistant areas (up to 16 active voice rooms via /satellite), Airplane Mode ON</p>
 
-          <!-- Key Proof Strip -->
-          <div class="walkthrough-block" id="walkthrough" style="margin-top: 36px;">
+          <!-- Narrated Setup Walkthrough (Stitch Obsidian Precision) -->
+          <div class="walkthrough-block wt-block" id="walkthrough">
             <div class="cinema-frame">
               <div class="cinema-inner">
                 <div class="cinema-bar">
                   <span class="cinema-bar-left">
                     <span class="status-dot"></span>
-                    Under-2-Minute Setup Walkthrough (v1.3.1)
+                    Narrated Setup Walkthrough
                   </span>
                   <span class="cinema-bar-right">
-                    <span>WAN OFF &middot; 1080p &middot; 1:38</span>
+                    <span>OFFLINE INSTALL &middot; 1080p &middot; 2:34</span>
                   </span>
                 </div>
                 <div class="video-aspect">
-                  <video id="walkthrough-video" controls playsinline preload="metadata">
-                    <source src="./assets/hearthmind-leo-v1.3.1-walkthrough.mp4" type="video/mp4">
+                  <video id="walkthrough-video" controls playsinline webkit-playsinline preload="metadata" poster="./assets/hearthmind-leo-setup-walkthrough-poster.jpg">
+                    <source src="./assets/hearthmind-leo-setup-walkthrough.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                   </video>
                 </div>
+                <!-- 8-Segment Interactive Chapter Progress Scrubber -->
+                <div class="wt-scrubber" id="wt-scrubber" role="group" aria-label="Walkthrough chapter progress">
+                  <button type="button" class="wt-seg active" data-wt-idx="0" aria-label="Jump to 0:00 Setup Guide &amp; Folder"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="1" aria-label="Jump to 0:12 Verify SHA-256"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="2" aria-label="Jump to 0:20 Offline .deb Install"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="3" aria-label="Jump to 0:35 Enable &amp; Verify Service"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="4" aria-label="Jump to 1:04 Admin PIN &amp; License"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="5" aria-label="Jump to 1:44 HA Token &amp; Sync"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="6" aria-label="Jump to 2:03 Local HTTPS &amp; Root CA"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                  <button type="button" class="wt-seg" data-wt-idx="7" aria-label="Jump to 2:17 Lobby Satellite Pairing"><span class="wt-seg-track"><span class="wt-seg-fill"></span></span></button>
+                </div>
+                <!-- Active Chapter Caption Strip -->
+                <div class="wt-caption-strip">
+                  <div class="wt-caption-left">
+                    <span class="wt-caption-badge" id="wt-caption-time">0:00</span>
+                    <span class="wt-caption-text" id="wt-caption-text">Clean Ubuntu install — Setup Guide overview &amp; opening the release folder</span>
+                  </div>
+                  <span class="wt-caption-count" id="wt-caption-count">01 / 08</span>
+                </div>
               </div>
             </div>
-            <p class="chapter-caption" style="margin-top: 12px;">
-              Clean Ubuntu 24.04 LTS install &amp; offline activation &rarr; Control Center <span class="mono">8090</span> (Entry PIN + Home Assistant token sync) &rarr; browser <span class="mono">/satellite</span> pairing &rarr; live local Kitchen light toggle.
-            </p>
+
+            <div class="wt-chapters-head">
+              <span>Chapters (8)</span>
+              <span>Tap any step to jump</span>
+            </div>
+
+            <!-- Desktop: 4x2 Grid · Mobile: Swipeable Scroll-Snap Rail -->
+            <div class="wt-chapter-grid" id="wt-chapter-grid" role="group" aria-label="Setup walkthrough chapters">
+              <button type="button" class="wt-card active" data-time="0" data-label="0:00" data-caption="Clean Ubuntu install — Setup Guide overview &amp; opening the release folder">
+                <div class="wt-card-top"><span class="wt-card-time">0:00</span><span class="wt-card-idx">01</span></div>
+                <div class="wt-card-title">Setup Guide &amp; Folder</div>
+                <div class="wt-card-desc">Open release folder in Ubuntu</div>
+              </button>
+              <button type="button" class="wt-card" data-time="12" data-label="0:12" data-caption="Verify package integrity with sha256sum -c (OK)">
+                <div class="wt-card-top"><span class="wt-card-time">0:12</span><span class="wt-card-idx">02</span></div>
+                <div class="wt-card-title">Verify SHA-256</div>
+                <div class="wt-card-desc">Confirm checksum OK</div>
+              </button>
+              <button type="button" class="wt-card" data-time="20" data-label="0:20" data-caption="Install pre-bundled .deb with dpkg — 11 models &amp; runtimes, zero downloads">
+                <div class="wt-card-top"><span class="wt-card-time">0:20</span><span class="wt-card-idx">03</span></div>
+                <div class="wt-card-title">Offline .deb Install</div>
+                <div class="wt-card-desc">11 pre-bundled models, 0 downloads</div>
+              </button>
+              <button type="button" class="wt-card" data-time="35" data-label="0:35" data-caption="Reload systemd, enable user service, confirm active (running) on port 8090">
+                <div class="wt-card-top"><span class="wt-card-time">0:35</span><span class="wt-card-idx">04</span></div>
+                <div class="wt-card-title">Enable &amp; Verify Service</div>
+                <div class="wt-card-desc">systemd active on port 8090</div>
+              </button>
+              <button type="button" class="wt-card" data-time="64" data-label="1:04" data-caption="Accept local HTTPS cert, set Admin PIN, activate offline Ed25519 license">
+                <div class="wt-card-top"><span class="wt-card-time">1:04</span><span class="wt-card-idx">05</span></div>
+                <div class="wt-card-title">Admin PIN &amp; License</div>
+                <div class="wt-card-desc">HTTPS cert, PIN &amp; offline key</div>
+              </button>
+              <button type="button" class="wt-card" data-time="104" data-label="1:44" data-caption="Create Home Assistant Long-Lived Token, Test &amp; Save, sync 532/550 entities live">
+                <div class="wt-card-top"><span class="wt-card-time">1:44</span><span class="wt-card-idx">06</span></div>
+                <div class="wt-card-title">HA Token &amp; Sync</div>
+                <div class="wt-card-desc">532/550 entities synced live</div>
+              </button>
+              <button type="button" class="wt-card" data-time="123" data-label="2:03" data-caption="Download local Root CA certificate (ca.crt) to clear LAN browser warnings">
+                <div class="wt-card-top"><span class="wt-card-time">2:03</span><span class="wt-card-idx">07</span></div>
+                <div class="wt-card-title">Local HTTPS &amp; Root CA</div>
+                <div class="wt-card-desc">Download ca.crt for LAN</div>
+              </button>
+              <button type="button" class="wt-card" data-time="137" data-label="2:17" data-caption="Open /satellite, pair room &amp; LAN token — green Connected &amp; Idle / Ready">
+                <div class="wt-card-top"><span class="wt-card-time">2:17</span><span class="wt-card-idx">08</span></div>
+                <div class="wt-card-title">Lobby Satellite Pairing</div>
+                <div class="wt-card-desc">Green Connected &amp; Idle/Ready</div>
+              </button>
+            </div>
+
+            <!-- 4-Item Spec Footer (2x2 on mobile) -->
+            <div class="wt-spec-footer" aria-label="Walkthrough technical details">
+              <div class="wt-spec-item">Ubuntu 24.04 LTS</div>
+              <div class="wt-spec-item">Zero Cloud Calls</div>
+              <div class="wt-spec-item">1080p Narrated</div>
+              <div class="wt-spec-item">2:34 Runtime</div>
+            </div>
           </div>
 
           <!-- Key Proof Strip -->
@@ -1677,7 +2027,7 @@
           <span class="section-kicker">Total Cost of Ownership</span>
           <h2 class="section-title">Built for client longevity. Priced for integrator margin.</h2>
           <p class="section-desc">
-            A direct 3-year ownership comparison between cloud-tethered voice ecosystems and Hearthmind Leo v1.3.1.
+            A direct 3-year ownership comparison between cloud-tethered voice ecosystems and Hearthmind Leo.
           </p>
         </div>
 
@@ -1699,11 +2049,11 @@
             <p style="margin-top:16px; font-size:0.75rem; color:var(--text-dim);">*Typical multi-room estimate including recurring subscriptions.</p>
           </div>
 
-          <!-- Right Elevated Panel: Hearthmind Leo v1.3.0 -->
+          <!-- Right Elevated Panel: Hearthmind Leo -->
           <div class="cmp-panel cmp-elevated reveal">
             <div>
               <div class="cmp-label">
-                <span>Hearthmind Leo v1.3.1</span>
+                <span>Hearthmind Leo</span>
                 <span class="cmp-tag">TURNKEY CLIENT RANGE</span>
               </div>
               <div class="cmp-price">~$2,500&ndash;$3,000</div>
@@ -1774,7 +2124,7 @@
         </div>
 
         <div class="scope-strip reveal">
-          <div><strong>Scope:</strong> Home Assistant only &middot; English-only &middot; Ubuntu 24.04 LTS &middot; 16 GB RAM &middot; 4 GB VRAM GPU &middot; 20 GB SSD &middot; Up to 16 browser <span class="mono">/satellite</span> rooms &middot; $0/mo forever &middot; Safety-first (locks, alarms &amp; garages hard-blocked by default) &middot; v1.3.1 ready now for 30-day showroom or bench NFR ($0).</div>
+          <div><strong>Scope:</strong> Home Assistant only &middot; English-only &middot; Ubuntu 24.04 LTS &middot; 16 GB RAM &middot; 4 GB VRAM GPU &middot; 20 GB SSD &middot; Up to 16 browser <span class="mono">/satellite</span> rooms &middot; $0/mo forever &middot; Safety-first (locks, alarms &amp; garages hard-blocked by default) &middot; Ready now for 30-day showroom or bench NFR ($0).</div>
         </div>
       </div>
     </section>
@@ -1863,12 +2213,12 @@
             </p>
             <div class="cta-direct">
               Direct email:<br>
-              <a href="mailto:hearthmindai@gmail.com?subject=Hearthmind%20Leo%20v1.3.1%20-%20Unplugged%20Demo%20%26%20NFR">hearthmindai@gmail.com</a>
+              <a href="mailto:hearthmindai@gmail.com?subject=Hearthmind%20Leo%20-%20Unplugged%20Demo%20%26%20NFR">hearthmindai@gmail.com</a>
             </div>
           </div>
 
           <form class="form-card specular" id="pilot-form" action="https://formspree.io/f/mbgobbba" method="POST">
-            <input type="hidden" name="_subject" value="Hearthmind Leo v1.3.1 - 10-Min Demo & 30-Day Showroom NFR">
+            <input type="hidden" name="_subject" value="Hearthmind Leo - 10-Min Demo & 30-Day Showroom NFR">
             <div class="form-grid">
               <div class="form-group">
                 <label for="name">Your Name *</label>
@@ -1951,10 +2301,10 @@
       els.forEach((el) => io.observe(el));
     })();
 
-    // 2. Interactive video chapter pill seeking
+    // 2. Scoped interactive video chapter seeking (#demo-video & #walkthrough-video)
     (function () {
       const video = document.getElementById("demo-video");
-      const btns = Array.from(document.querySelectorAll(".chapter-btn"));
+      const btns = Array.from(document.querySelectorAll("#demo .chapter-btn"));
       const cap = document.getElementById("chapter-caption");
       if (!video || !btns.length) return;
 
@@ -1997,6 +2347,100 @@
           if (t >= times[i] - 0.15) activeIdx = i;
         }
         setActive(activeIdx);
+      });
+    })();
+
+    // 2b. Stitch Obsidian Precision walkthrough player (8-segment scrubber + 4x2 grid / mobile swipe rail)
+    (function () {
+      const video = document.getElementById("walkthrough-video");
+      const grid = document.getElementById("wt-chapter-grid");
+      const cards = Array.from(document.querySelectorAll("#wt-chapter-grid .wt-card"));
+      const segs = Array.from(document.querySelectorAll("#wt-scrubber .wt-seg"));
+      const fills = segs.map((s) => s.querySelector(".wt-seg-fill"));
+      const capTime = document.getElementById("wt-caption-time");
+      const capText = document.getElementById("wt-caption-text");
+      const capCount = document.getElementById("wt-caption-count");
+      if (!video || !cards.length) return;
+
+      const FALLBACK_DUR = 154.233;
+      const times = cards.map((c) => Number(c.dataset.time) || 0);
+      let pendingSeek = null;
+      let lastActive = -1;
+
+      function getDuration() {
+        return Number.isFinite(video.duration) && video.duration > 0 ? video.duration : FALLBACK_DUR;
+      }
+
+      function scrollCardIntoRail(idx) {
+        if (!grid || window.innerWidth >= 768) return;
+        const card = cards[idx];
+        if (!card) return;
+        const left = card.offsetLeft - grid.offsetLeft - 4;
+        grid.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+      }
+
+      function updateProgressBars(t) {
+        const total = getDuration();
+        for (let i = 0; i < segs.length; i++) {
+          const start = times[i];
+          const end = i < times.length - 1 ? times[i + 1] : total;
+          const pct = end > start ? Math.max(0, Math.min(100, ((t - start) / (end - start)) * 100)) : 0;
+          if (fills[i]) fills[i].style.width = pct.toFixed(1) + "%";
+        }
+      }
+
+      function setActive(idx, allowScroll) {
+        cards.forEach((c, i) => c.classList.toggle("active", i === idx));
+        segs.forEach((s, i) => s.classList.toggle("active", i === idx));
+        const card = cards[idx];
+        if (card) {
+          if (capTime) capTime.textContent = card.dataset.label || "";
+          if (capText) capText.textContent = card.dataset.caption || "";
+          if (capCount) capCount.textContent = String(idx + 1).padStart(2, "0") + " / " + String(cards.length).padStart(2, "0");
+        }
+        if (allowScroll && idx !== lastActive) {
+          scrollCardIntoRail(idx);
+        }
+        lastActive = idx;
+      }
+
+      function seekToChapter(idx) {
+        const target = times[idx];
+        setActive(idx, true);
+        updateProgressBars(target);
+        if (video.readyState >= 1) {
+          video.currentTime = target;
+          pendingSeek = null;
+        } else {
+          pendingSeek = target;
+        }
+        video.play().catch(function () {});
+      }
+
+      cards.forEach((card, idx) => {
+        card.addEventListener("click", function () { seekToChapter(idx); });
+      });
+      segs.forEach((seg, idx) => {
+        seg.addEventListener("click", function () { seekToChapter(idx); });
+      });
+
+      video.addEventListener("loadedmetadata", function () {
+        if (pendingSeek !== null) {
+          video.currentTime = pendingSeek;
+          pendingSeek = null;
+        }
+        updateProgressBars(video.currentTime || 0);
+      });
+
+      video.addEventListener("timeupdate", function () {
+        if (video.seeking || pendingSeek !== null) return;
+        const t = video.currentTime;
+        let activeIdx = 0;
+        for (let i = 0; i < times.length; i++) {
+          if (t >= times[i] - 0.15) activeIdx = i;
+        }
+        setActive(activeIdx, true);
+        updateProgressBars(t);
       });
     })();
 
@@ -2061,7 +2505,7 @@
           _replyto: emailVal,
           market: marketVal || "Not specified",
           deployments: deploymentsVal,
-          _subject: "Hearthmind Leo v1.3.0 - 10-Min Demo & 30-Day Showroom NFR (" + (companyVal || nameVal) + ")"
+          _subject: "Hearthmind Leo - 10-Min Demo & 30-Day Showroom NFR (" + (companyVal || nameVal) + ")"
         };
 
         const defaultLabel = "Book 10-Min Unplugged Demo & 30-Day Showroom NFR ($0)";

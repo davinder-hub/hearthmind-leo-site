@@ -1,14 +1,14 @@
-# Hearthmind Leo v1.3.1
+# Hearthmind Leo
 
 > Multi-Room Offline Voice OS for Home Assistant — Zero Cloud Fees. Zero APK/MDM Headaches. Built for Integrators.
 
 Website: https://davinder-hub.github.io/hearthmind-leo-site/
 Demo Video (YouTube): https://www.youtube.com/watch?v=7UeVyXi_u3I
 Contact: hearthmindai@gmail.com
-Release: v1.3.1 ready now for 30-Day Showroom / Bench NFR testing ($0).
+Release: Ready now for 30-Day Showroom / Bench NFR testing ($0).
 
 ## Overview
-Hearthmind Leo v1.3.1 is a software-only, 100% offline, on-premise multi-room voice OS built exclusively for Home Assistant. Bring your own Ubuntu 24.04 PC with a 4 GB VRAM dedicated GPU — plug-and-play setup in minutes with zero cloud dependency, zero recurring monthly API fees, and zero audio stored on disk. Built primarily for Home Assistant integrators (US, UK, Canada, EU, AU/NZ), with 30-day Showroom / Bench NFR ($0) licenses available for integrators and reviewers.
+Hearthmind Leo is a software-only, 100% offline, on-premise multi-room voice OS built exclusively for Home Assistant. Bring your own Ubuntu 24.04 PC with a 4 GB VRAM dedicated GPU — plug-and-play setup in minutes with zero cloud dependency, zero recurring monthly API fees, and zero audio stored on disk. Built primarily for Home Assistant integrators (US, UK, Canada, EU, AU/NZ), with 30-day Showroom / Bench NFR ($0) licenses available for integrators and reviewers.
 
 ## Key Capabilities
 - **Up to 16 Active Voice Rooms via Browser (`/satellite`):** Runs directly on Android, iPad, and FireOS wall tablets over local TLS with zero custom APK or MDM maintenance.
@@ -19,7 +19,7 @@ Hearthmind Leo v1.3.1 is a software-only, 100% offline, on-premise multi-room vo
 
 ## Total Cost Comparison (3-Year TCO)
 - **Josh.ai (3-Yr TCO):** $5,660 (*Typical multi-room estimate including recurring subscriptions.)
-- **Hearthmind Leo v1.3.0 Turnkey Client Range:** ~$2,500–$3,000 (typical turnkey client quote: your Ubuntu PC + your install + Leo software license — NOT software price alone) · $0/month forever
+- **Hearthmind Leo Turnkey Client Range:** ~$2,500–$3,000 (typical turnkey client quote: your Ubuntu PC + your install + Leo software license — NOT software price alone) · $0/month forever
 - **Founding Partner Margin:** 50%+ Founding Partner Margin on the integrator's turnkey deployment (first 10 paid homes)
 - **Showroom Evaluation:** 30-Day Showroom NFR license ($0)
 - **Note:** Wholesale software pricing is shared privately during a 10-minute unplugged live demo.
@@ -33,7 +33,7 @@ Software-only offline license — bring your own Ubuntu 24.04 PC with a 4 GB VRA
 - **Storage & Network:** 20 GB free SSD space, wired local LAN (no internet required)
 
 ## Scope & Roadmap
-- **Scope:** Home Assistant only · English-only · Ubuntu 24.04 LTS · 16 GB RAM · 4 GB VRAM GPU · 20 GB SSD · Up to 16 browser `/satellite` rooms · $0/mo forever · Safety-first (locks, alarms & garages hard-blocked by default) · v1.3.1 ready now for 30-day showroom or bench NFR ($0).
+- **Scope:** Home Assistant only · English-only · Ubuntu 24.04 LTS · 16 GB RAM · 4 GB VRAM GPU · 20 GB SSD · Up to 16 browser `/satellite` rooms · $0/mo forever · Safety-first (locks, alarms & garages hard-blocked by default) · Ready now for 30-day showroom or bench NFR ($0).
 
 ## Frequently Asked Questions
 - **Why a dedicated GPU instead of a cheap CPU Mini PC?** CPU-only boxes lag under multi-room load; a dedicated 4 GB VRAM GPU keeps local device control instant and on-device responses smooth, completely offline.
